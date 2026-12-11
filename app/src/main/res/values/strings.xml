@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BitMesh</string>
+    <string name="tab_chat">Mesh Chat</string>
+    <string name="tab_topology">RF Mesh</string>
+    <string name="tab_inspector">Packets</string>
+    <string name="mode_offline_radio">Radio Only</string>
+    <string name="mode_hybrid_nostr">Hybrid Nostr</string>
+    <string name="grant_radio_permissions">Enable BLE &amp; Nearby Radios</string>
+    <string name="hint_broadcast">Broadcast signed packet or /who, /ping, /ttl 4…</string>
+    <string name="hint_dm">Send encrypted DM packet…</string>
+    <string name="action_send">TX</string>
+    <string name="service_channel_name">BitMesh Background Relay</string>
+    <string name="service_notification_title">BitMesh Radio Active</string>
+    <string name="service_notification_body">Relaying nearby BLE GATT &amp; P2P_CLUSTER packets</string>
+</resources>

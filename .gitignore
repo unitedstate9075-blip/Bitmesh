@@ -1,0 +1,15 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example

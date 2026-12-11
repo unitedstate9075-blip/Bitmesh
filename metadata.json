@@ -1,0 +1,6 @@
+{
+  "name": "BitMesh",
+  "description": "Offline-first decentralized peer-to-peer mesh messenger with Nearby Connections P2P_CLUSTER, raw BLE GATT multi-hop relaying, and optional Nostr relay bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
